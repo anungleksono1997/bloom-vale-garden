@@ -1,0 +1,39 @@
+/* BLOOM VALE — page + canvas styling: soft greens, rounded, readable. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #a5dc8d;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#game {
+  display: block;
+  /* Logical canvas is 960x720; scale it to fit the window, keeping its shape. */
+  width: min(100vw, calc(100vh * 960 / 720));
+  height: min(100vh, calc(100vw * 720 / 960));
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(30, 70, 25, 0.35);
+  background: #a5dc8d;
+  cursor: pointer;
+  touch-action: none;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
